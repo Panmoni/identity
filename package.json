@@ -11,6 +11,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "mainnet-js": "^2.3.0"
+    "mainnet-js": "^3.1.7"
   }
 }
